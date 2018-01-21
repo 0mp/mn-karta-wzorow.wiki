@@ -7,3 +7,7 @@
 # Skrypty
 
 - https://github.com/BAndysc/MetodyNumeryczneMIMUW2017
+
+# Inne
+
+- https://www.impan.pl/~szczep/AMM1/Kincaid.pdf
